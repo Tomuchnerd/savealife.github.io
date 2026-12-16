@@ -3,29 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no">
 <title>Support | Save A Life</title>
+<meta name="description" content="Contact Save A Life support and learn how to add your university.">
+<meta name="theme-color" content="#0c0e24">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
-<header><h1>Support</h1></header>
-<nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
-<main>
-  <div class="card emergency">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="32" height="32"> Save A Life</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <ul id="menu">
+      <li><a href="index.html#try">Quick check</a></li>
+      <li><a href="index.html#overdose">Overdose</a></li>
+      <li><a href="index.html#locator">Naloxone</a></li>
+      <li><a href="index.html#screens">Screens</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a class="cta" href="support.html" aria-current="page">Support</a></li>
+    </ul>
+  </div>
+</header>
+<div class="wrap page-head"><h1>Support</h1></div>
+<div class="wrap doc single">
+
+<main class="prose" id="main">
+  <div class="callout emergency">
     <strong>Need help right now?</strong> Do not email us. Call <strong>911</strong>, or call/text <strong>988</strong> for the Suicide &amp; Crisis Lifeline.
   </div>
 
-  <h2>Contact us</h2>
+  <h2 id="contact-us">Contact us</h2>
   <p>App questions, bug reports, or to ask us to add or correct your university's information:</p>
-  <p><strong>Email:</strong>Support@savealiferesources.com</p>
+  <p><strong>Email:</strong> <a href="mailto:Support@savealiferesources.com">Support@savealiferesources.com</a></p>
 
-  <h2>Adding your university</h2>
+  <h2 id="adding-your-university">Adding your university</h2>
   <p>Please send your school's name and links to its counseling center, campus police number, alcohol-free events page, self-harm prevention page, and medical amnesty policy. We verify every entry before it appears in the app.</p>
 
-  <h2>FAQ</h2>
-  <div class="card"><strong>Does the app need an account?</strong><br>No.</div>
-  <div class="card"><strong>Does it work offline?</strong><br>Yes. Core guidance, the quiz, and lessons work without internet. Live numbers and university updates need a connection.</div>
-  <div class="card"><strong>Is the BAC simulator accurate?</strong><br>It is a rough educational estimate only. Never use it to decide whether it is safe to drive.</div>
+  <h2 id="faq">FAQ</h2>
+  <div class="callout faq"><strong>Does the app need an account?</strong>No.</div>
+  <div class="callout faq"><strong>Does it work offline?</strong>Yes. Core guidance, the quiz, and lessons work without internet. Live numbers and university updates need a connection.</div>
+  <div class="callout faq"><strong>Is the BAC simulator accurate?</strong>It is a rough educational estimate only. Never use it to decide whether it is safe to drive.</div>
+
+  <a class="back-top" href="#main">↑ Back to top</a>
 </main>
-<footer>&copy; 2026 Save A Life</footer>
+</div>
+<footer>
+  <div class="wrap">
+    <div class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="support.html">Support</a></div>
+    &copy; 2026 Save A Life. Not medical advice. If someone is in danger, call 911.
+  </div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
