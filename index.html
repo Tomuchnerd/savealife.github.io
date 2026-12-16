@@ -3,38 +3,407 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Save A Life: alcohol safety for students</title>
-<meta name="description" content="A free iPhone app that helps students know when to call for help, find campus and crisis resources, and learn alcohol safety.">
+<meta name="format-detection" content="telephone=no">
+<title>Save A Life: alcohol and drug safety for students</title>
+<meta name="description" content="A free iPhone app that helps students know when to call for help, find campus and crisis resources, and learn alcohol and drug safety.">
+<meta name="theme-color" content="#0c0e24">
+<meta property="og:title" content="Save A Life: know the signs, know who to call">
+<meta property="og:description" content="A free, private iPhone app for alcohol and drug safety: when to call 911, campus and crisis resources, naloxone locator, and a learning course.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<script>document.documentElement.className+=' js'</script>
 </head>
 <body>
-<header>
-  <h1>Save A Life</h1>
-  <p>Know when to call for help. Know what to do until it arrives.</p>
-</header>
-<nav>
-  <a href="index.html">Home</a>
-  <a href="privacy.html">Privacy</a>
-  <a href="support.html">Support</a>
-</nav>
-<main>
-  <div class="card emergency">
-    <strong>In an emergency, call 911.</strong> For suicide or crisis support in the U.S., call or text <strong>988</strong>. Poison Control: <strong>1-800-222-1222</strong>.
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/logo.svg" alt="" width="32" height="32"> Save A Life</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <ul id="menu">
+      <li><a href="#try">Quick check</a></li>
+      <li><a href="#overdose">Overdose</a></li>
+      <li><a href="#locator">Naloxone</a></li>
+      <li><a href="#screens">Screens</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li><a href="terms.html">Terms</a></li>
+      <li><a class="cta" href="support.html">Support</a></li>
+    </ul>
   </div>
+</header>
 
-  <h2>What the app does</h2>
-  <div class="card"><strong>When to call for help.</strong> A quick check tells you whether to call 911, watch closely, or that things look normal, then walks you through the recovery position and Good Samaritan basics.</div>
-  <div class="card"><strong>Crisis resources.</strong> One-tap access to 988, Crisis Text Line, Poison Control, and overdose steps.</div>
-  <div class="card"><strong>University resources.</strong> Choose your school to see campus police, counseling, and alcohol-free activities.</div>
-  <div class="card"><strong>Learning course.</strong> Short interactive lessons with saved progress and a BAC simulator.</div>
+<main id="main">
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Free iPhone app · Alcohol &amp; drug safety</span>
+      <h1>Know the signs.<br><span class="grad">Know who to call.</span></h1>
+      <p class="sub">Save A Life helps you know when to call for help, and what to do until it arrives, with campus and crisis resources one tap away.</p>
+      <div class="cta-row">
+        <!-- When the app is live, replace the first button with:
+             <a class="btn" href="YOUR_APP_STORE_URL">Download on the App Store</a> -->
+        <a class="btn" href="#try">▶ Try the quick check</a>
+        <a class="btn ghost" href="#locator">🗺️ See the naloxone locator</a>
+      </div>
+      <div class="chips" aria-label="Highlights">
+        <span class="chip"><b>✓</b> No account</span>
+        <span class="chip"><b>✓</b> No ads</span>
+        <span class="chip"><b>✓</b> Works offline</span>
+        <span class="chip"><b>✓</b> Collects no personal data</span>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="false">
+      <div class="glow"></div><div class="ring"></div><div class="ring"></div><div class="ring"></div>
+      <div class="phone">
+        <div class="screen">
+          <img class="on" src="img/home.webp" alt="Save A Life home screen with tiles for Save A Life (when to call, crisis and overdose help), University Resources, Naloxone Locator and Learning Course, plus an estimate of U.S. alcohol and drug overdose deaths this year" width="920" height="2000">
+        </div>
+      </div>
+      <div class="float a"><i>📞</i> Call 911</div>
+      <div class="float b"><i>💬</i> Text 988</div>
+      <a class="float c" href="#locator"><i>🗺️</i> Naloxone nearby</a>
+    </div>
+  </div>
+</section>
 
-  <h2>Our approach</h2>
-  <p>Save A Life does not support drinking, and especially not underage drinking. It exists to help people stay safe and help each other when something goes wrong. The app collects no personal data. See our <a href="privacy.html">privacy policy</a>.</p>
+<section class="strip" aria-label="Emergency numbers">
+  <div class="wrap">
+    <div class="box reveal">
+      <strong>In an emergency, call <b class="num">911</b>.</strong>
+      <span>Suicide &amp; crisis support (U.S.): call or text <b class="num">988</b></span>
+      <span>Poison Control: <b class="num">1-800-222-1222</b></span>
+    </div>
+  </div>
+</section>
 
-  <h2>Disclaimer</h2>
-  <p>This app is educational and is not medical advice. It does not replace emergency services or professional care.</p>
+<!-- ================= IMPACT ================= -->
+<section class="impact" id="impact">
+  <div class="wrap">
+    <div class="card-big reveal">
+      <div class="label">Estimated U.S. deaths so far in <span id="year">2026</span></div>
+      <div class="counters">
+        <div><div class="counter" id="counter" aria-live="off">170,305</div><p>from excessive alcohol use</p></div>
+        <div><div class="counter od" id="counterOd" aria-live="off">75,000</div><p>from drug overdoses</p></div>
+      </div>
+      <p>This is why the app exists.</p>
+      <small>Linear estimates for this year. Alcohol: CDC annual average of 178,307 (<a href="https://www.cdc.gov/mmwr/volumes/73/wr/mm7308a1.htm">MMWR, 2024</a>). Overdoses: 79,384 deaths in 2024 (<a href="https://www.cdc.gov/nchs/products/databriefs/db549.htm">CDC NCHS, 2026</a>).</small>
+    </div>
+  </div>
+</section>
 
+<!-- ================= FEATURES ================= -->
+<section id="features">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">What the app offers</span>
+      <h2 class="title">Everything you need in the moment, and before it.</h2>
+      <p class="lead">Four tools in one calm, simple app. No sign-up, no clutter.</p>
+    </div>
+    <div class="bento">
+      <a class="tile t1 reveal" href="#try"><span class="ico" aria-hidden="true">🚨</span><h3>When to call for help</h3><p>A quick six-question check tells you whether to call 911, watch closely, or that things look normal. Then it walks you through the recovery position and Good Samaritan basics. Try it below ↓</p></a>
+      <a class="tile t3 reveal d1" href="#locator"><span class="ico" aria-hidden="true">🗺️</span><h3>Naloxone locator</h3><p>See naloxone sites on your campus map, sorted by distance, with open or closed status. Try it below ↓</p></a>
+      <article class="tile t2 reveal"><span class="ico" aria-hidden="true">🏛️</span><h3>University resources</h3><p>Choose your school to see campus police, counseling, medical amnesty policy and alcohol-free activities.</p></article>
+      <article class="tile t4 reveal d1"><span class="ico" aria-hidden="true">🎓</span><h3>Learning course</h3><p>14 short interactive lessons, myth busters and scenarios, with saved progress.</p></article>
+      <article class="tile t5 reveal d2"><span class="ico" aria-hidden="true">🧪</span><h3>BAC simulator</h3><p>See how weight, drinks and time change a rough estimate, and why it never makes driving safe.</p></article>
+      <article class="tile t6 reveal"><span class="ico" aria-hidden="true">📞</span><h3>Crisis resources</h3><p>One-tap access to 988, Crisis Text Line, Poison Control, SAMHSA and overdose steps.</p></article>
+      <article class="tile t7 reveal d1"><span class="ico" aria-hidden="true">💜</span><h3>Self-harm &amp; depression support</h3><p>Clear ways to reach help, plus guidance on how you can help someone else.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRY IT: QUICK CHECK (same questions and logic as the app) ================= -->
+<section id="try">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Interactive · Quick check</span>
+      <h2 class="title">Try the app's quick check.</h2>
+      <p class="lead">The app's six warning-sign questions, plus one more: could drugs be involved? Picture someone who has been drinking or using drugs and answer for them.</p>
+    </div>
+    <div class="panel reveal">
+      <div class="demo-grid">
+        <div class="qc" id="qc">
+          <div class="qc-top"><span id="qcCount">Question 1 of 7</span><button class="qc-back" id="qcBack" type="button" hidden>← Back</button></div>
+          <div class="qc-prog" aria-hidden="true"><i id="qcBar"></i></div>
+          <div class="qc-card" id="qcQ" aria-live="polite">Are they hard to wake, unresponsive, or unable to stay awake?</div>
+          <div class="qc-btns">
+            <button class="qc-yes" id="qcYes" type="button">Yes</button>
+            <button class="qc-no" id="qcNo" type="button">No / Not sure</button>
+          </div>
+          <ol class="qc-dots" id="qcDots" aria-label="Your answers"></ol>
+          <p class="hint">Educational demo only. It can't see the situation. If you're unsure, call 911.</p>
+        </div>
+        <div class="verdict" id="verdict" aria-live="polite">
+          <h3>How the check decides</h3>
+          <p>Questions 1–6 are each a <b class="c-call">call</b> sign or a <b class="c-watch">watch</b> sign. You get one of three answers:</p>
+          <ul class="tiers">
+            <li><span class="pill call">Call 911 now</span> if <em>any</em> call sign is a yes (questions 1–4).</li>
+            <li><span class="pill watch">Watch closely</span> if only watch signs are a yes (questions 5–6).</li>
+            <li><span class="pill ok">Likely okay</span> if every answer is no.</li>
+          </ul>
+          <p>The last question asks if <b>drugs</b> could be involved. If you answer yes or not sure, your result also shows <b>naloxone</b>: where to find it and how to use it. If you answer no, you just get your next steps.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= OVERDOSE (signs, steps and resources from the app) ================= -->
+<section id="overdose">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Overdose</span>
+      <h2 class="title">Recognize an overdose. Act fast.</h2>
+      <p class="lead">From the app's Overdose screen and lessons. You don't need to be sure opioids were involved to treat it as an emergency.</p>
+    </div>
+    <div class="panel reveal">
+      <div class="demo-grid od-grid">
+        <div>
+          <div class="label od-h">Warning signs of an opioid overdose</div>
+          <div class="od-signs" id="odSigns">
+            <button type="button" class="od-sign" aria-pressed="false" data-why="Breathing that is very slow, shallow, irregular or stops is the most dangerous sign."><span>🫁</span>Slow, shallow or stopped breathing</button>
+            <button type="button" class="od-sign" aria-pressed="false" data-why="If they won't wake up or respond to you, it's an emergency."><span>😶</span>Hard to wake or unresponsive</button>
+            <button type="button" class="od-sign" aria-pressed="false" data-why="Choking or gurgling sounds can mean their airway is blocked. Roll them onto their side."><span>🔊</span>Choking or gurgling sounds</button>
+            <button type="button" class="od-sign" aria-pressed="false" data-why="A limp body that doesn't respond to touch is a warning sign."><span>🫠</span>Limp body</button>
+            <button type="button" class="od-sign" aria-pressed="false" data-why="Lips or fingertips may turn blue or gray, and skin may be pale, cold or clammy."><span>🔵</span>Pale, blue, cold or clammy skin</button>
+            <button type="button" class="od-sign" aria-pressed="false" data-why="Very small, pinpoint pupils can happen with opioids. Not seeing this doesn't rule out an overdose."><span>👁️</span>Pinpoint pupils</button>
+          </div>
+          <p class="od-why" id="odWhy" aria-live="polite">Tap a sign to learn more. <strong>Any one of them is enough to call 911.</strong></p>
+        </div>
+        <div class="od-steps" aria-live="polite">
+          <div class="label od-h">What to do</div>
+          <div class="od-stepper">
+            <div class="od-count" id="odCount">Step 1 of 4</div>
+            <div class="od-step" id="odStep"></div>
+            <div class="od-nav"><button type="button" class="restart" id="odPrev">← Back</button><button type="button" class="btn" id="odNext">Next step →</button></div>
+          </div>
+          <div class="od-links"><span class="call-fake">📞 Call 911</span><a class="nalox-link" href="#locator">🗺️ Find naloxone</a><a class="nalox-link alt" href="#naloxone-howto" data-howto>🩺 How to use it</a></div>
+        </div>
+      </div>
+      <div class="od-res">
+        <div><strong>Poison Control</strong><b class="num">1-800-222-1222</b><span>Free, 24/7 expert advice in the U.S. If the person is unresponsive or not breathing, call 911 first.</span></div>
+        <div><strong>SAMHSA National Helpline</strong><b class="num">1-800-662-4357</b><span>Free, confidential treatment referral and information.</span></div>
+        <div><strong>Good Samaritan &amp; medical amnesty</strong><span>Many states and schools protect people who call for help. The rules vary and aren't guaranteed, so don't let fear of trouble stop you from calling.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NALOXONE LOCATOR DEMO ================= -->
+<section id="locator">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Interactive · Naloxone locator</span>
+      <h2 class="title">Find Narcan near you, even offline.</h2>
+      <p class="lead">This is how the app's locator works. Pick your school once, and its naloxone sites are saved on your phone. Tap the map to move yourself, or change the time, and watch the list update.</p>
+    </div>
+    <div class="panel reveal loc">
+      <div class="loc-steps" aria-label="How the locator works">
+        <div><b>1</b><span>Choose your university. Its sites are saved offline.</span></div>
+        <div><b>2</b><span>Allow location to sort sites by distance. Your location stays on your phone.</span></div>
+        <div><b>3</b><span>Red pins are open now and gray pins are closed. Directions open in Apple Maps.</span></div>
+      </div>
+      <div class="loc-controls">
+        <div class="seg" id="locPerm" role="group" aria-label="Location access"><button type="button" aria-pressed="true" data-on="1">📍 Location on</button><button type="button" aria-pressed="false" data-on="0">Location off</button></div>
+        <div class="field loc-time"><label for="locT">Time <output id="locTO">2:00 PM</output></label><input id="locT" type="range" min="0" max="47" step="1" value="28"></div>
+      </div>
+      <div class="loc-grid">
+        <div class="loc-mapwrap">
+          <svg class="loc-map" id="locMap" viewBox="0 0 600 270" role="application" aria-label="Sample campus map. Click or tap to move your location; arrow keys also move you." tabindex="0"></svg>
+          <button class="loc-recenter" id="locRecenter" type="button">➤ Reset my location</button>
+          <div class="loc-legend"><span><i class="lg open"></i>Open</span><span><i class="lg closed"></i>Closed</span><span><i class="lg you"></i>You</span></div>
+        </div>
+        <div class="loc-side">
+          <div class="loc-banner" id="locBanner" hidden>📍 <span>Allow Location Services so this locator can show nearby Narcan and help you find it in an emergency.</span></div>
+          <div class="loc-head"><strong>Sample University</strong> <span class="demo-tag">Demo data</span></div>
+          <p class="loc-sub" id="locSub">Nearby naloxone sites, sorted using your current location.</p>
+          <ul class="loc-list" id="locList"></ul>
+        </div>
+      </div>
+      <div class="loc-foot">
+        <details class="howto" id="naloxone-howto">
+          <summary>🩺 How to use naloxone</summary>
+          <ol>
+            <li>Call 911 immediately. If someone else is with you, have them call while you give naloxone. Do not delay the emergency call.</li>
+            <li>Follow the package instructions. For a single-use nasal spray, place the nozzle in one nostril and press the plunger fully to give one dose. Do not test or prime the device.</li>
+            <li>If they don't respond, or become very sleepy or breathe abnormally again, give another dose with a new device every 2–3 minutes if available, until help arrives.</li>
+            <li>Stay with them and watch their breathing. If they are unconscious but breathing, place them in the recovery position.</li>
+            <li>Naloxone can wear off before the opioid does. They still need emergency care even if they wake up.</li>
+          </ol>
+        </details>
+        <p class="loc-warn"><strong>If someone may be overdosing, call <b class="num">911</b> and give naloxone if it's available.</strong> Don't delay emergency care to travel to a location.</p>
+        <p class="hint">Sample campus with made-up sites, for demonstration only. In the app you'll see your own school's verified locations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SCREENS ================= -->
+<section id="screens">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Inside the app</span>
+      <h2 class="title">Designed to be clear when it counts.</h2>
+      <p class="lead">Big buttons, plain language, and the most important action always on top.</p>
+    </div>
+    <div class="gallery reveal">
+      <div class="tabs" id="tabs" role="tablist" aria-label="App screens">
+        <button class="tab" role="tab" style="--c:var(--red)" data-img="whentocall" data-alt="When to call screen showing the six warning signs and a large Call 911 button"><h3><span class="dot"></span>When to call</h3><p>Campus police and 911 on top, the six warning signs, and the recovery position.</p><span class="bar"></span></button>
+        <button class="tab" role="tab" style="--c:var(--red)" data-img="result" data-alt="Quick check result reading Call 911 now with naloxone guidance"><h3><span class="dot"></span>Quick check</h3><p>Six questions in, a clear answer out: call 911, watch closely, or you're likely okay.</p><span class="bar"></span></button>
+        <button class="tab" role="tab" style="--c:var(--orange)" data-img="overdose" data-alt="Overdose screen with Campus Police, Call 911, naloxone and Poison Control"><h3><span class="dot"></span>Overdose</h3><p>What to do and who to call, with naloxone and Poison Control a tap away.</p><span class="bar"></span></button>
+        <button class="tab" role="tab" style="--c:var(--purple)" data-img="university" data-alt="University Resources screen listing campus police, counseling and alcohol-free activities"><h3><span class="dot"></span>University resources</h3><p>Pick your school for verified numbers, counseling and alcohol-free ideas.</p><span class="bar"></span></button>
+        <button class="tab" role="tab" style="--c:var(--orange)" data-img="locator" data-mock="locator" data-alt="Naloxone Locator screen on a sample campus map, with red pins for open naloxone sites and your location"><h3><span class="dot"></span>Naloxone locator</h3><p>Campus map and sorted list, saved offline so it works when you need it.</p><span class="bar"></span></button>
+        <button class="tab" role="tab" style="--c:var(--purple)" data-img="selfharm" data-alt="Self-harm and depression screen with 988, Crisis Text Line and SAMHSA"><h3><span class="dot"></span>Self-harm &amp; depression</h3><p>988, text lines and ways to help, plus your campus's support.</p><span class="bar"></span></button>
+        <button class="tab" role="tab" style="--c:var(--teal)" data-img="course" data-alt="Learning Course screen showing lesson progress and topics"><h3><span class="dot"></span>Learning course</h3><p>Short lessons, myth busters, scenarios and a final challenge.</p><span class="bar"></span></button>
+        <button class="tab" role="tab" style="--c:var(--gold)" data-img="bac" data-alt="BAC Simulator with sliders for weight, drinks and hours"><h3><span class="dot"></span>BAC simulator</h3><p>A rough educational estimate, with no promise it is safe to drive.</p><span class="bar"></span></button>
+      </div>
+      <div class="phone"><div class="screen" id="shot"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BAC ================= -->
+<section id="bac">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Interactive</span>
+      <h2 class="title">See how fast it adds up.</h2>
+      <p class="lead">Move the sliders to explore how weight, number of drinks and time change a rough blood alcohol estimate.</p>
+    </div>
+    <div class="panel reveal">
+      <div class="demo-grid">
+        <div>
+          <div class="field">
+            <div class="lab">Who is drinking?</div>
+            <div class="seg" id="sex"><button aria-pressed="true" data-r="0.68">Male-typical</button><button aria-pressed="false" data-r="0.55">Female-typical</button></div>
+          </div>
+          <div class="field"><label for="wt">Weight <output id="wtO">150 lb</output></label><input id="wt" type="range" min="90" max="300" step="5" value="150"></div>
+          <div class="field"><label for="dr">Standard drinks <output id="drO">3</output></label><input id="dr" type="range" min="0" max="15" step="1" value="3"></div>
+          <div class="field"><label for="hr">Over how long <output id="hrO">1.0 hours</output></label><input id="hr" type="range" min="0.5" max="12" step="0.5" value="1"></div>
+          <p class="hint">1 drink = 12 oz beer, 5 oz wine, or 1.5 oz liquor.</p>
+        </div>
+        <div>
+          <div class="label" style="color:var(--gold);font-weight:700">Estimated BAC</div>
+          <div class="bac-num" id="bacN">0.076%</div>
+          <div class="meter" role="img" aria-label="BAC level meter"><i id="meter" style="width:100%"></i></div>
+          <p id="bacT" style="margin:.2rem 0;font-size:1.05rem">Judgment, reaction time and coordination are affected. Driving is unsafe.</p>
+          <div class="bac-warn" id="bacW">⚠️ At this level, someone who can't stay awake, is vomiting while drowsy, or breathes slowly needs <b class="num">911</b> now.</div>
+          <div class="bac-note"><strong>No reliable sober-up countdown.</strong> Alcohol metabolism varies widely, so this can't predict when someone is safe to drive. Coffee, food and showers do not sober anyone up.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MYTH OR FACT ================= -->
+<section id="myths">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">From the learning course</span>
+      <h2 class="title">Myth or fact? Flip to find out.</h2>
+      <p class="lead">Tap a card to reveal the answer. The course has plenty more.</p>
+    </div>
+    <div class="flips">
+      <button class="flip ismyth reveal" aria-pressed="false">
+        <span class="in">
+          <span class="face f"><span class="tag">Myth or fact?</span><span class="q">Alcohol is a stimulant because it makes people feel energetic.</span><span class="tap">Tap to flip ↻</span></span>
+          <span class="face b"><span class="verdict-t">Myth</span><span class="ans">Alcohol is a depressant. It slows the brain, judgment, coordination, reaction time and memory. The early "buzz" is the brain's control centers being dulled.</span></span>
+        </span>
+      </button>
+      <button class="flip ismyth reveal d1" aria-pressed="false">
+        <span class="in">
+          <span class="face f"><span class="tag">Myth or fact?</span><span class="q">Coffee, food or a cold shower will sober someone up.</span><span class="tap">Tap to flip ↻</span></span>
+          <span class="face b"><span class="verdict-t">Myth</span><span class="ans">Only time lowers blood alcohol, and it varies from person to person. Coffee, food and showers don't, so never use them to decide someone is safe to drive.</span></span>
+        </span>
+      </button>
+      <button class="flip isfact reveal d2" aria-pressed="false">
+        <span class="in">
+          <span class="face f"><span class="tag">Myth or fact?</span><span class="q">A blackout means the brain stopped recording memories.</span><span class="tap">Tap to flip ↻</span></span>
+          <span class="face b"><span class="verdict-t">Fact</span><span class="ans">A blackout isn't "passing out." The person may walk and talk, but the brain isn't saving new memories. It's a sign of dangerously high alcohol levels.</span></span>
+        </span>
+      </button>
+      <button class="flip ismyth reveal" aria-pressed="false">
+        <span class="in">
+          <span class="face f"><span class="tag">Myth or fact?</span><span class="q">You should wait to act until you know for sure that opioids were involved.</span><span class="tap">Tap to flip ↻</span></span>
+          <span class="face b"><span class="verdict-t">Myth</span><span class="ans">Treat a suspected overdose as an emergency. Call 911 and give naloxone if it's available when an opioid overdose is possible.</span></span>
+        </span>
+      </button>
+      <button class="flip ismyth reveal d1" aria-pressed="false">
+        <span class="in">
+          <span class="face f"><span class="tag">Myth or fact?</span><span class="q">If the person wakes up after naloxone, they no longer need emergency help.</span><span class="tap">Tap to flip ↻</span></span>
+          <span class="face b"><span class="verdict-t">Myth</span><span class="ans">Naloxone can wear off before the opioid does, and the overdose can come back. They still need emergency care and someone watching them.</span></span>
+        </span>
+      </button>
+      <button class="flip ismyth reveal d2" aria-pressed="false">
+        <span class="in">
+          <span class="face f"><span class="tag">Myth or fact?</span><span class="q">It's safe to leave a very drunk person alone to sleep it off.</span><span class="tap">Tap to flip ↻</span></span>
+          <span class="face b"><span class="verdict-t">Myth</span><span class="ans">Never leave them alone. Watch their breathing and whether they can be woken, and call for help if either is a problem.</span></span>
+        </span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section id="how">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">How it works</span>
+      <h2 class="title">Three steps. No sign-up.</h2>
+    </div>
+    <div class="steps" id="steps">
+      <div class="step reveal" style="--c:var(--red)"><div class="n">1</div><h3>Open the app</h3><p>No account, no login. It's ready the moment it opens.</p></div>
+      <div class="step reveal d1" style="--c:var(--purple)"><div class="n">2</div><h3>Check the situation</h3><p>Answer a few quick questions about what you are seeing.</p></div>
+      <div class="step reveal d2" style="--c:var(--teal)"><div class="n">3</div><h3>Get clear next steps</h3><p>Call 911, keep watching closely, or follow first-aid guidance until help arrives.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRIVACY ================= -->
+<section id="privacy">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="eyebrow">Private by design</span>
+      <h2 class="title">Nothing to sign up for. Nothing to collect.</h2>
+      <p class="lead">Your school and lesson progress stay on your phone. Read the full <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+    <div class="nos">
+      <div class="no reveal"><span>👤</span><s>Accounts</s></div>
+      <div class="no reveal d1"><span>📢</span><s>Ads</s></div>
+      <div class="no reveal d2"><span>🕵️</span><s>Tracking</s></div>
+      <div class="no reveal d3"><span>💸</span><s>Selling data</s></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= APPROACH ================= -->
+<section id="approach" style="padding-top:20px">
+  <div class="wrap">
+    <div class="approach">
+      <div class="note reveal"><h3>Our approach</h3><p>Save A Life does not support drinking or drug use, and especially not underage drinking. It exists to help people stay safe and help each other when something goes wrong.</p></div>
+      <div class="note reveal d1"><h3>Disclaimer</h3><p>This app is educational and is not medical advice. It does not replace emergency services or professional care. See our <a href="terms.html">Terms of Service</a>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="box reveal center">
+      <h2 class="title">Questions or feedback?</h2>
+      <p class="lead">Bug reports, or want your university added? We'd love to hear from you.</p>
+      <a class="btn" href="support.html">Contact support</a>
+    </div>
+  </div>
+</section>
 </main>
-<footer>&copy; 2026 Save A Life. Not medical advice. If someone is in danger, call 911.</footer>
+
+<footer>
+  <div class="wrap">
+    <div class="links"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="support.html">Support</a></div>
+    &copy; 2026 Save A Life. Not medical advice. If someone is in danger, call 911.
+  </div>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>
